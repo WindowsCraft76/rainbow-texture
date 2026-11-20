@@ -1,0 +1,9 @@
+{
+  "texture": {
+    "mipmap_strategy": "dark_cutout"
+  },
+  "animation": {
+    "frametime": 2,
+    "interpolate": true
+  }
+}

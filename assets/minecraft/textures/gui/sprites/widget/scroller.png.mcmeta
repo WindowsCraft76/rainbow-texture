@@ -1,0 +1,16 @@
+{
+  "gui": {
+    "scaling": {
+      "type": "nine_slice",
+      "width": 6,
+      "height": 32,
+      "border": 1
+    }
+  },
+  "animation": {
+    "frametime": 2,
+    "interpolate": true,
+    "width": 6,
+    "height": 32
+  }
+}
